@@ -1,0 +1,158 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    font-family: "Helvetica Neue", Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.4;
+    color: #222;
+    background: #fff;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+
+@layer components {
+  .lm-kicker {
+    color: #0066cc;
+    font-weight: 700;
+    font-style: normal;
+  }
+
+  .lm-section-header {
+    border-top: 2px solid #222;
+    margin-bottom: 10px;
+    margin-top: 20px;
+    color: #000000;
+  }
+
+  .lm-section-header span {
+    font-size: 0.8rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .lm-section-header a {
+    font-size: 0.8rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .lm-section-header a:after {
+    content: " ›";
+  }
+
+  .lm-divider {
+    border-top: 1px solid #999999;
+    margin: 12px 0;
+  }
+
+  .lm-border {
+    border-color: #999999;
+  }
+
+  .lm-headline {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #222;
+  }
+
+  .lm-headline:hover {
+    color: #0066cc;
+    cursor: pointer;
+  }
+
+  .lm-bullet {
+    font-size: 0.82rem;
+    color: #222;
+    padding-left: 14px;
+    position: relative;
+    margin-bottom: 4px;
+    line-height: 1.35;
+  }
+
+  .lm-bullet::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+  }
+
+  .lm-byline {
+    font-size: 0.68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: #666;
+    margin-top: 4px;
+  }
+
+  .article-body p {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1rem;
+    line-height: 1.65;
+    color: #222;
+    margin-bottom: 1.2em;
+  }
+
+  .article-body a {
+    color: #0066cc;
+  }
+
+  .article-body strong {
+    font-weight: 700;
+  }
+
+  .lm-sticky-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: #fff;
+    border-bottom: 2px solid #232323;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 42px;
+  }
+
+  .lm-directo {
+    background: #cc0000;
+    color: #fff;
+    font-size: 0.65rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 1px 5px;
+    letter-spacing: 0.04em;
+  }
+
+  .lm-podcast-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    color: #006699;
+    font-size: 0.65rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+}
